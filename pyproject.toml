@@ -1,0 +1,25 @@
+[project]
+name = "comfyui-wan-alpha-plusplus"
+version = "1.0.0"
+description = "ComfyUI nodes for Wan-Alpha++ RGBA video: VAE load, conditioning, decode, and save."
+authors = [
+  {name = "Wakaura Asaho", email = "onestandaction@gmail.com"}
+]
+readme = "README.md"
+license = { file = "LICENSE" }
+classifiers = []
+dependencies = [
+  "comfyui-frontend-package>=1.37.11",
+  "einops",
+]
+
+[project.urls]
+bugs = "https://github.com/wakaura-asaho/comfyui-wan-alpha-plusplus/issues"
+homepage = "https://github.com/wakaura-asaho/comfyui-wan-alpha-plusplus"
+Repository = "https://github.com/wakaura-asaho/comfyui-wan-alpha-plusplus"
+
+[tool.comfy]
+PublisherId = "wakaura"
+DisplayName = "ComfyUI-Wan-Alpha-PlusPlus"
+Icon = "https://avatars.githubusercontent.com/u/211500799"
+requires-comfyui = ">=0.12.3"
